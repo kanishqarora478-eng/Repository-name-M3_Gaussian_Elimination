@@ -1,0 +1,98 @@
+{
+  "scenes": [
+    {
+      "scene": "scene_1",
+      "voice_file": "Assets/my_voiceover/scene_1.m4a",
+      "raw_video_duration_s": 35.65,
+      "voice_duration_s": 36.395,
+      "hold_added_s": 0.995,
+      "final_scene_duration_s": 36.65,
+      "trailing_silence_s": 0.255,
+      "timeline_start_s": 0.0,
+      "timeline_end_s": 36.65,
+      "input_loudness_lufs": -14.19,
+      "normalized_loudness_lufs": -15.8
+    },
+    {
+      "scene": "scene_2",
+      "voice_file": "Assets/my_voiceover/scene_2.m4a",
+      "raw_video_duration_s": 35.217,
+      "voice_duration_s": 33.088,
+      "hold_added_s": 0.0,
+      "final_scene_duration_s": 35.217,
+      "trailing_silence_s": 2.129,
+      "timeline_start_s": 36.65,
+      "timeline_end_s": 71.867,
+      "input_loudness_lufs": -15.7,
+      "normalized_loudness_lufs": -15.9
+    },
+    {
+      "scene": "scene_3",
+      "voice_file": "Assets/my_voiceover/scene_3.m4a",
+      "raw_video_duration_s": 36.033,
+      "voice_duration_s": 33.365,
+      "hold_added_s": 0.0,
+      "final_scene_duration_s": 36.033,
+      "trailing_silence_s": 2.668,
+      "timeline_start_s": 71.867,
+      "timeline_end_s": 107.9,
+      "input_loudness_lufs": -18.83,
+      "normalized_loudness_lufs": -15.9
+    },
+    {
+      "scene": "scene_4",
+      "voice_file": "Assets/my_voiceover/scene_4.m4a",
+      "raw_video_duration_s": 98.167,
+      "voice_duration_s": 93.632,
+      "hold_added_s": 0.0,
+      "final_scene_duration_s": 98.167,
+      "trailing_silence_s": 4.535,
+      "timeline_start_s": 107.9,
+      "timeline_end_s": 206.067,
+      "input_loudness_lufs": -14.02,
+      "normalized_loudness_lufs": -15.7
+    },
+    {
+      "scene": "scene_5",
+      "voice_file": "Assets/my_voiceover/scene_5.m4a",
+      "raw_video_duration_s": 32.733,
+      "voice_duration_s": 29.376,
+      "hold_added_s": 0.0,
+      "final_scene_duration_s": 32.733,
+      "trailing_silence_s": 3.357,
+      "timeline_start_s": 206.067,
+      "timeline_end_s": 238.8,
+      "input_loudness_lufs": -15.2,
+      "normalized_loudness_lufs": -16.0
+    },
+    {
+      "scene": "scene_6",
+      "voice_file": "Assets/my_voiceover/scene_6.m4a",
+      "raw_video_duration_s": 19.717,
+      "voice_duration_s": 17.045,
+      "hold_added_s": 0.0,
+      "final_scene_duration_s": 19.717,
+      "trailing_silence_s": 2.671,
+      "timeline_start_s": 238.8,
+      "timeline_end_s": 258.517,
+      "input_loudness_lufs": -16.92,
+      "normalized_loudness_lufs": -16.0
+    }
+  ],
+  "final_video": "Gaussian_Elimination_Final_My_Voice.mp4",
+  "final_specs": {
+    "duration_s": 258.538,
+    "duration_min": 4.31,
+    "under_7_min_limit": true,
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9",
+    "fps": "60/1",
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "file_size_mb": 20.14
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "scene_1": {
+    "audio_file": "Assets/audio/scene_1.wav",
+    "duration": 35.186,
+    "segments": [
+      {
+        "id": "s1_01",
+        "text": "Suppose we have three mystery lab components: a processor x, a memory module y, and a storage drive z.",
+        "start": 0.0,
+        "speech_duration": 6.36,
+        "pause": 0.45,
+        "slot_duration": 6.81,
+        "end": 6.81
+      },
+      {
+        "id": "s1_02",
+        "text": "Three bundles give us three equations: x plus y plus z equals 6, 2x plus 3y plus z equals 11, and x plus 2y plus 3z equals 14.",
+        "start": 6.81,
+        "speech_duration": 11.208,
+        "pause": 0.45,
+        "slot_duration": 11.658,
+        "end": 18.468
+      },
+      {
+        "id": "s1_03",
+        "text": "So how can we find three unknown values when we have three interconnected equations?",
+        "start": 18.468,
+        "speech_duration": 4.56,
+        "pause": 0.9,
+        "slot_duration": 5.46,
+        "end": 23.928
+      },
+      {
+        "id": "s1_04",
+        "text": "Solving them individually with substitution gets messy fast, and for larger systems, guesswork breaks down.",
+        "start": 23.928,
+        "speech_duration": 5.952,
+        "pause": 0.45,
+        "slot_duration": 6.402,
+        "end": 30.33
+      },
+      {
+        "id": "s1_05",
+        "text": "What we need is a clean, systematic algorithm: Gaussian Elimination.",
+        "start": 30.33,
+        "speech_duration": 4.056,
+        "pause": 0.8,
+        "slot_duration": 4.856,
+        "end": 35.186
+      }
+    ]
+  },
+  "scene_2": {
+    "audio_file": "Assets/audio/scene_2.wav",
+    "duration": 34.748,
+    "segments": [
+      {
+        "id": "s2_01",
+        "text": "Gaussian Elimination is a structured algorithm for solving linear systems step by step.",
+        "start": 0.0,
+        "speech_duration": 5.208,
+        "pause": 0.45,
+        "slot_duration": 5.658,
+        "end": 5.658
+      },
+      {
+        "id": "s2_02",
+        "text": "First, we pack the coefficients of x, y, and z into a coefficient matrix, and append the constants behind a bar to form the augmented matrix.",
+        "start": 5.658,
+        "speech_duration": 8.376,
+        "pause": 0.6,
+        "slot_duration": 8.976,
+        "end": 14.634
+      },
+      {
+        "id": "s2_03",
+        "text": "Each row is an equation. Our goal is Row Echelon Form, a staircase where every leading pivot has zeros below it.",
+        "start": 14.634,
+        "speech_duration": 6.552,
+        "pause": 0.45,
+        "slot_duration": 7.002,
+        "end": 21.636
+      },
+      {
+        "id": "s2_04",
+        "text": "We use three elementary row operations: swapping two rows, scaling a row by a non-zero constant, and adding a multiple of one row to another.",
+        "start": 21.636,
+        "speech_duration": 7.92,
+        "pause": 0.6,
+        "slot_duration": 8.52,
+        "end": 30.156
+      },
+      {
+        "id": "s2_05",
+        "text": "Because every move is reversible, the solution set never changes.",
+        "start": 30.156,
+        "speech_duration": 3.792,
+        "pause": 0.8,
+        "slot_duration": 4.592,
+        "end": 34.748
+      }
+    ]
+  },
+  "scene_3": {
+    "audio_file": "Assets/audio/scene_3.wav",
+    "duration": 35.498,
+    "segments": [
+      {
+        "id": "s3_01",
+        "text": "Visually, each linear equation in x, y, and z defines a flat plane in 3D space.",
+        "start": 0.0,
+        "speech_duration": 5.76,
+        "pause": 0.45,
+        "slot_duration": 6.21,
+        "end": 6.21
+      },
+      {
+        "id": "s3_02",
+        "text": "Equation one, x plus y plus z equals 6, forms this cyan plane.",
+        "start": 6.21,
+        "speech_duration": 4.8,
+        "pause": 0.6,
+        "slot_duration": 5.4,
+        "end": 11.61
+      },
+      {
+        "id": "s3_03",
+        "text": "Equation two, 2x plus 3y plus z equals 11, adds a blue plane. Together they intersect along this straight line.",
+        "start": 11.61,
+        "speech_duration": 7.896,
+        "pause": 0.6,
+        "slot_duration": 8.496,
+        "end": 20.106
+      },
+      {
+        "id": "s3_04",
+        "text": "Now equation three, x plus 2y plus 3z equals 14, slices across that line at one unique common intersection point.",
+        "start": 20.106,
+        "speech_duration": 8.376,
+        "pause": 0.6,
+        "slot_duration": 8.976,
+        "end": 29.082
+      },
+      {
+        "id": "s3_05",
+        "text": "That point is our unique solution. Let us encode these planes into an augmented matrix and solve it.",
+        "start": 29.082,
+        "speech_duration": 5.616,
+        "pause": 0.8,
+        "slot_duration": 6.416,
+        "end": 35.498
+      }
+    ]
+  },
+  "scene_4": {
+    "audio_file": "Assets/audio/scene_4.wav",
+    "duration": 97.648,
+    "segments": [
+      {
+        "id": "s4_01",
+        "text": "First, we write our system as the augmented matrix: 1, 1, 1, 6; 2, 3, 1, 11; and 1, 2, 3, 14.",
+        "start": 0.0,
+        "speech_duration": 10.416,
+        "pause": 0.6,
+        "slot_duration": 11.016,
+        "end": 11.016
+      },
+      {
+        "id": "s4_02",
+        "text": "Step one: our first pivot is 1 in row one, column one. We must eliminate the 2 and the 1 directly below it.",
+        "start": 11.016,
+        "speech_duration": 6.456,
+        "pause": 0.45,
+        "slot_duration": 6.906,
+        "end": 17.922
+      },
+      {
+        "id": "s4_03",
+        "text": "Apply row two becomes row two minus 2 times row one. Subtracting 2, 2, 2, 12 from 2, 3, 1, 11 gives 0, 1, negative 1, and negative 1.",
+        "start": 17.922,
+        "speech_duration": 11.232,
+        "pause": 0.6,
+        "slot_duration": 11.832,
+        "end": 29.754
+      },
+      {
+        "id": "s4_04",
+        "text": "Next, row three becomes row three minus row one. Subtracting 1, 1, 1, 6 from 1, 2, 3, 14 leaves 0, 1, 2, and 8. Column one is cleared!",
+        "start": 29.754,
+        "speech_duration": 11.904,
+        "pause": 0.8,
+        "slot_duration": 12.704,
+        "end": 42.458
+      },
+      {
+        "id": "s4_05",
+        "text": "Step two: move to the second pivot, 1 in row two, column two, and target the 1 directly beneath it.",
+        "start": 42.458,
+        "speech_duration": 6.096,
+        "pause": 0.45,
+        "slot_duration": 6.546,
+        "end": 49.004
+      },
+      {
+        "id": "s4_06",
+        "text": "Apply row three becomes row three minus row two. Careful with signs: 2 minus negative 1 is 3, and 8 minus negative 1 is 9. Row three becomes 0, 0, 3, 9.",
+        "start": 49.004,
+        "speech_duration": 11.472,
+        "pause": 0.6,
+        "slot_duration": 12.072,
+        "end": 61.076
+      },
+      {
+        "id": "s4_07",
+        "text": "Notice the pivot staircase, 1, 1, and 3, with zeros below. That is Row Echelon Form!",
+        "start": 61.076,
+        "speech_duration": 5.976,
+        "pause": 0.9,
+        "slot_duration": 6.876,
+        "end": 67.952
+      },
+      {
+        "id": "s4_08",
+        "text": "Step three is back substitution, starting from the bottom. Row three says 3z equals 9, so z equals 3.",
+        "start": 67.952,
+        "speech_duration": 7.2,
+        "pause": 0.5,
+        "slot_duration": 7.7,
+        "end": 75.652
+      },
+      {
+        "id": "s4_09",
+        "text": "Row two says y minus z equals negative 1. Substituting z equals 3 gives y minus 3 equals negative 1, so y equals 2.",
+        "start": 75.652,
+        "speech_duration": 8.544,
+        "pause": 0.5,
+        "slot_duration": 9.044,
+        "end": 84.696
+      },
+      {
+        "id": "s4_10",
+        "text": "Finally, row one says x plus y plus z equals 6. With y equals 2 and z equals 3, we get x equals 1. Our solution is x equals 1, y equals 2, z equals 3.",
+        "start": 84.696,
+        "speech_duration": 11.952,
+        "pause": 1.0,
+        "slot_duration": 12.952,
+        "end": 97.648
+      }
+    ]
+  },
+  "scene_5": {
+    "audio_file": "Assets/audio/scene_5.wav",
+    "duration": 32.16,
+    "segments": [
+      {
+        "id": "s5_01",
+        "text": "Let us verify x equals 1, y equals 2, and z equals 3 in the original equations.",
+        "start": 0.0,
+        "speech_duration": 5.736,
+        "pause": 0.45,
+        "slot_duration": 6.186,
+        "end": 6.186
+      },
+      {
+        "id": "s5_02",
+        "text": "1 plus 2 plus 3 equals 6. 2 times 1 plus 3 times 2 plus 3 equals 11. And 1 plus 2 times 2 plus 3 times 3 equals 14. All three hold!",
+        "start": 6.186,
+        "speech_duration": 12.336,
+        "pause": 0.7,
+        "slot_duration": 13.036,
+        "end": 19.222
+      },
+      {
+        "id": "s5_03",
+        "text": "In 3D space, 1, 2, 3 is the exact point where all three planes meet.",
+        "start": 19.222,
+        "speech_duration": 5.112,
+        "pause": 0.45,
+        "slot_duration": 5.562,
+        "end": 24.784
+      },
+      {
+        "id": "s5_04",
+        "text": "Gaussian Elimination simply transformed the system into easier echelon planes without changing that intersection point.",
+        "start": 24.784,
+        "speech_duration": 6.576,
+        "pause": 0.8,
+        "slot_duration": 7.376,
+        "end": 32.16
+      }
+    ]
+  },
+  "scene_6": {
+    "audio_file": "Assets/audio/scene_6.wav",
+    "duration": 19.126,
+    "segments": [
+      {
+        "id": "s6_01",
+        "text": "Three key takeaways: first, convert any linear system into an augmented matrix.",
+        "start": 0.0,
+        "speech_duration": 4.968,
+        "pause": 0.45,
+        "slot_duration": 5.418,
+        "end": 5.418
+      },
+      {
+        "id": "s6_02",
+        "text": "Second, elementary row operations reach Row Echelon Form while preserving solutions. Third, back substitution reveals every unknown.",
+        "start": 5.418,
+        "speech_duration": 8.088,
+        "pause": 0.7,
+        "slot_duration": 8.788,
+        "end": 14.206
+      },
+      {
+        "id": "s6_03",
+        "text": "Thanks for watching, and good luck with Linear Algebra and Calculus!",
+        "start": 14.206,
+        "speech_duration": 3.72,
+        "pause": 1.2,
+        "slot_duration": 4.92,
+        "end": 19.126
+      }
+    ]
+  },
+  "_total_duration": 254.366,
+  "_tts_engine": "edge-tts (en-US-BrianNeural)"
+}

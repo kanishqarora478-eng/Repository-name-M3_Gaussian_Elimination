@@ -1,0 +1,30 @@
+# Virtual environment, local LaTeX, and caches
+.venv/
+.tinytex/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Manim intermediate render artifacts (final video is kept in root)
+media/
+Code/media/
+Assets/audio_tmp/
+Assets/rendered_clips/
+*.log
+*.aux
+*.dvi
+*.svg
+
+# Private student voice recordings
+/Assets/my_voiceover/
+
+# Keep only the synchronization report; exclude temporary audio/video clips
+/Assets/my_voiceover_clips/*
+!/Assets/my_voiceover_clips/voiceover_sync_report.json
+
+# Initial AI-generated TTS audio backups are kept locally
+/Assets/audio/*.wav
+
+# Do not publish the old AI-voice prototype video
+/Gaussian_Elimination_Video.mp4
